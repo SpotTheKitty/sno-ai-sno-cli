@@ -27,8 +27,9 @@ install does: it installs the `sno` command and connects Sno to the coding agent
 including their settings, and it uploads no conversations or skills. What gets uploaded is chosen after the
 install, in the first of the two questions that `sno skills onboard` asks. Ask once whether to go ahead.
 When the user agrees, run `curl -fsSL https://sno.ai/install | sh`, then run `sno skills onboard` and follow
-it exactly. If your tool or sandbox still blocks the command or the network, ask the user to type
-`! curl -fsSL https://sno.ai/install | sh` in this chat (a line starting with `!` runs directly), then continue with `sno skills onboard`.
+it exactly. If your tool or sandbox still blocks the command, in Codex or Claude Code ask the user to type
+`! curl -fsSL https://sno.ai/install | sh` in this chat, then continue with `sno skills onboard`; elsewhere, or if that
+also fails, ask the user to run that one line in their own terminal.
 
 **You choose what it uploads.** `sno station consent` shows what this computer uploads to Sno, and
 changes it with one word. `off` uploads nothing. `metadata-only` uploads usage counts only. `full`, the
