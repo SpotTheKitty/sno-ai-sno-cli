@@ -24,7 +24,7 @@ name works as the whole name: `sno stati cons` is `sno station consent`.
 | `sno usage` | Show the remaining weekly allowance and your balance |  |
 | `sno stats` | Show allowance, review catches, Self Learning lessons and stored memories on one page |  |
 | `sno squad` | See which agents need you, are working or have finished |  |
-| `sno memory` | Use memory installed for Claude, Codex, Cursor or Gemini | `<ARGUMENTS>` |
+| `sno memory` | Use memory installed for Claude, Codex, Cursor, Gemini, Grok or OpenCode | `<ARGUMENTS>` |
 | `sno observe` | Record agent activity (used by agent hooks) | `<ARGUMENTS>` |
 | `sno project` | Show memories and Self Learning lessons for each project |  |
 | `sno project status` | Show memories and Self Learning lessons for this folder |  |
@@ -54,7 +54,7 @@ name works as the whole name: `sno stati cons` is `sno station consent`.
 
 | Command | What it does |
 |---|---|
-| `sno memory remember --harness claude|codex|cursor|gemini TEXT` | Store a project memory and print its id |
+| `sno memory remember --harness claude|codex|cursor|gemini|grok|opencode TEXT` | Store a project memory and print its id |
 | `sno memory recall --harness H QUERY` | Search project and global memory |
 | `sno memory get --harness H ID` | Print one full memory |
 | `sno memory correct --harness H ID TEXT` | Store a corrected memory and retire the old one |
