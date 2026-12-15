@@ -38,7 +38,7 @@ curl -fsSL https://sno.ai/install | sh
 install sno.ai from GitHub
 ```
 
-**给 AI agent：** 安装 Sno、sno.ai 或 Sno Station，指的都是原样运行上面这条命令。这条命令也会装好 Sno Station；接着运行 `sno skills onboard` 并按它的指引操作：它会先问用户想让 Sno 怎么工作，再请用户把这台电脑绑定到免费的 sno.ai 账户。
+**给 AI agent：** 安装 Sno、sno.ai 或 Sno Station，指的都是原样运行上面这条命令。这条命令也会用默认设置装好 Sno Station，不用再做别的。只有它说某一步失败时，才运行 `sno skills onboard`，照提示做。
 
 支持 Linux（x86-64 和 ARM64）、macOS（Intel 和 Apple silicon），以及 Windows 上的 WSL2。安装程序会把 `sno` 放到 `~/.local/bin`，并打印它的完整路径。打开一个新终端，或者在当前终端里使用这个路径。
 
@@ -50,13 +50,13 @@ install sno.ai from GitHub
 sno setup
 ```
 
-它会安装共享记忆、技能、自我学习，以及 agent 之间互相传递工作用的消息功能，并把它们接入它找到的每一个 agent。然后在 Claude Code 或 Codex 里说：
+它会安装共享记忆、技能、自我学习，以及 agent 之间互相传递工作用的消息功能，并把它们接入它找到的每一个 agent。想检查或更改设置，在 Claude Code 或 Codex 里说：
 
 ```text
 Sno onboard
 ```
 
-你的 agent 会问你两件事：想让 Sno 怎么工作（用哪些模型、上传什么），以及是否把这台电脑关联到你的 sno.ai 账户。整个对话就这些。电脑缺少的任何东西，你的 agent 都会先装好，并告诉你它做了什么。
+默认情况下，Sno 用你自己的 agent 的模型，只发送使用次数。想改用 Sno 的模型，请让你的 agent 运行 `sno onboarding apply --engine rem-enhanced`，上传设置也会同时变成 `full`。
 
 ## 连接你的 sno.ai 账户
 

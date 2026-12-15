@@ -37,7 +37,7 @@ curl -fsSL https://sno.ai/install | sh
 install sno.ai from GitHub
 ```
 
-**AI 에이전트에게:** Sno, sno.ai 또는 Sno Station을 설치한다는 것은 위의 명령을 그대로 실행한다는 뜻입니다. 이 명령은 Sno Station 설정까지 합니다. 이어서 `sno skills onboard`를 실행하고 그 안내를 따르세요: 사용자에게 Sno가 어떻게 일할지 묻고, 이어서 이 컴퓨터를 무료 sno.ai 계정에 연결하도록 안내합니다.
+**AI 에이전트에게:** Sno, sno.ai 또는 Sno Station을 설치한다는 것은 위의 명령을 그대로 실행한다는 뜻입니다. 이 명령은 기본 설정으로 Sno Station 설정까지 마치므로 더 할 일이 없습니다. 실패한 단계가 있다고 나올 때만 `sno skills onboard`를 실행하고 안내를 따르세요.
 
 Linux(x86-64와 ARM64), macOS(Intel과 Apple silicon), Windows의 WSL2에서 동작합니다. 설치 프로그램은 `sno`를 `~/.local/bin`에 넣고 전체 경로를 출력합니다. 새 터미널을 열거나, 지금 쓰고 있는 터미널에서는 그 경로를 사용하세요.
 
@@ -49,13 +49,13 @@ Linux(x86-64와 ARM64), macOS(Intel과 Apple silicon), Windows의 WSL2에서 동
 sno setup
 ```
 
-공유 메모리, 스킬, Self Learning, 그리고 에이전트끼리 작업을 넘겨줄 때 쓰는 메시지 기능을 설치하고, 찾은 모든 에이전트에 연결합니다. 그런 다음 Claude Code나 Codex 안에서 이렇게 말하세요:
+공유 메모리, 스킬, Self Learning, 그리고 에이전트끼리 작업을 넘겨줄 때 쓰는 메시지 기능을 설치하고, 찾은 모든 에이전트에 연결합니다. 설정을 확인하거나 바꾸려면 Claude Code나 Codex 안에서 이렇게 말하세요:
 
 ```text
 Sno onboard
 ```
 
-에이전트는 두 가지를 묻습니다: Sno가 어떻게 일할지(어떤 모델을 쓰고 무엇을 업로드할지), 그리고 이 컴퓨터를 여러분의 sno.ai 계정에 연결할지. 대화는 그게 전부입니다. 컴퓨터에 빠진 것이 있으면 에이전트가 먼저 설치하고 무엇을 했는지 알려 줍니다.
+기본 설정에서 Sno는 여러분의 에이전트 자체 모델을 쓰고 사용 횟수만 보냅니다. Sno의 모델을 쓰고 싶다면 에이전트에게 `sno onboarding apply --engine rem-enhanced`를 실행해 달라고 하세요. 업로드 설정도 `full`로 바뀝니다.
 
 ## sno.ai 계정 연결
 

@@ -38,7 +38,7 @@ curl -fsSL https://sno.ai/install | sh
 install sno.ai from GitHub
 ```
 
-**給 AI 代理人：** 安裝 Sno、sno.ai 或 Sno Station，指的都是照原樣執行上面這條指令。這條指令也會裝好 Sno Station；接著執行 `sno skills onboard` 並照著它的指引操作：它會先問使用者想讓 Sno 怎麼運作，再請使用者把這台電腦連結到免費的 sno.ai 帳號。
+**給 AI 代理人：** 安裝 Sno、sno.ai 或 Sno Station，指的都是照原樣執行上面這條指令。這條指令也會用預設設定裝好 Sno Station，不用再做別的。只有它說某一步失敗時，才執行 `sno skills onboard`，照提示做。
 
 支援 Linux（x86-64 與 ARM64）、macOS（Intel 與 Apple silicon），以及 Windows 上的 WSL2。安裝程式會把 `sno` 放到 `~/.local/bin`，並印出它的完整路徑。請開啟新的終端機，或在目前的終端機裡使用這個路徑。
 
@@ -50,13 +50,13 @@ install sno.ai from GitHub
 sno setup
 ```
 
-它會安裝共用記憶、技能、自我學習，以及代理人之間互相傳遞工作用的訊息功能，並把它們接到它找到的每一個代理人上。接著在 Claude Code 或 Codex 裡說：
+它會安裝共用記憶、技能、自我學習，以及代理人之間互相傳遞工作用的訊息功能，並把它們接到它找到的每一個代理人上。想檢查或更改設定，在 Claude Code 或 Codex 裡說：
 
 ```text
 Sno onboard
 ```
 
-您的代理人會問您兩件事：想讓 Sno 怎麼運作（用哪些模型、上傳什麼），以及是否要把這台電腦連結到您的 sno.ai 帳號。整段對話就這樣。電腦缺少的任何東西，您的代理人都會先裝好，並告訴您它做了什麼。
+預設情況下，Sno 使用您自己的代理人的模型，只傳送使用次數。想改用 Sno 的模型，請讓您的代理人執行 `sno onboarding apply --engine rem-enhanced`，上傳設定也會同時變成 `full`。
 
 ## 連結您的 sno.ai 帳號
 

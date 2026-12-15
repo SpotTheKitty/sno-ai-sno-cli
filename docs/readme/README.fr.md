@@ -53,8 +53,8 @@ install sno.ai from GitHub
 ```
 
 **Pour les agents IA :** installer Sno, sno.ai ou Sno Station signifie exécuter la commande ci-dessus telle quelle.
-Elle configure aussi Sno Station ; lancez ensuite `sno skills onboard` et suivez-le : il demande à l'utilisateur comment Sno
-doit travailler, puis lui propose de lier l'ordinateur à un compte sno.ai gratuit.
+Elle configure aussi Sno Station avec les réglages par défaut ; il n'y a rien d'autre à faire. Seulement si elle
+signale qu'une étape a échoué, lancez `sno skills onboard` et suivez ses instructions.
 
 Linux (x86-64 et ARM64), macOS (Intel et Apple Silicon) et WSL2 sous Windows. L'installateur place
 `sno` dans `~/.local/bin` et affiche son chemin complet. Ouvrez un nouveau terminal, ou utilisez ce
@@ -70,17 +70,16 @@ sno setup
 ```
 
 Elle installe la mémoire partagée, les skills, Self Learning et les messages par lesquels vos agents
-se passent le travail. Elle branche le tout sur chaque agent qu'elle trouve. Dites ensuite ceci dans
-Claude Code ou Codex :
+se passent le travail. Elle branche le tout sur chaque agent qu'elle trouve. Pour vérifier ou
+modifier la configuration, dites ceci dans Claude Code ou Codex :
 
 ```text
 Sno onboard
 ```
 
-Votre agent vous pose deux questions : comment Sno doit travailler (quels modèles il utilise et ce qu'il
-envoie), et s'il faut lier cet ordinateur à votre
-compte sno.ai. C'est toute la conversation. Ce qui manque à l'ordinateur, votre agent l'installe
-d'abord et vous dit ce qu'il a fait.
+Par défaut, Sno utilise le modèle de votre propre agent et n'envoie que des chiffres d'usage. Si vous préférez
+les modèles de Sno, demandez à votre agent de lancer `sno onboarding apply --engine rem-enhanced`. Cela règle aussi
+les envois sur `full`.
 
 ## Connecter votre compte sno.ai
 
